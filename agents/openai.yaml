@@ -1,0 +1,6 @@
+interface:
+  display_name: "一句话短视频"
+  short_description: "从书名或一句需求自动生成六十秒内电影感中文竖屏成片"
+  default_prompt: "Use $make-short-video to turn a book title or short brief into a polished Chinese vertical video under one minute."
+policy:
+  allow_implicit_invocation: true

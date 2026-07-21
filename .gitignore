@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+short-video-runs/
+audio/
+captions/
+qa/
+renders/
+*.wav
+*.mp4
+runtime-status.json
